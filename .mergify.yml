@@ -1,0 +1,12 @@
+pull_request_rules:
+  - name: ORGB-MARKER rule-alpha
+    conditions:
+      - label = ORGB-MARKER-never-matches
+    actions:
+      label:
+        add:
+          - ORGB-MARKER
+queue_rules:
+  - name: ORGB-MARKER-queue
+    merge_conditions:
+      - check-success = ORGB-MARKER-check
